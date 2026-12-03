@@ -2,7 +2,8 @@
   "client_id": "https://aspalagin.github.io/kotbanzai-cimd/client-metadata.json",
   "client_name": "KotBanzai (OpenClaw)",
   "redirect_uris": [
-    "http://127.0.0.1:8989/oauth/callback"
+    "http://127.0.0.1:8989/oauth/callback",
+    "https://gw.kotbanzai.com/oauth/mcp/callback"
   ],
   "grant_types": [
     "authorization_code",
